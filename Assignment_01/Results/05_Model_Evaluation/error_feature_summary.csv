@@ -1,0 +1,11 @@
+Feature,Below 10th percentile,Above 90th percentile,Error Type,Shared Count
+Flow Bytes/s,5,0,False Positive,5
+Total Backward Packets,5,0,False Positive,5
+Average Packet Size,5,0,False Positive,5
+Packet Length Mean,5,0,False Positive,5
+Bwd Header Length,5,0,False Positive,5
+Fwd Packet Length Max,4,1,False Negative,4
+Total Length of Fwd Packets,4,1,False Negative,4
+act_data_pkt_fwd,4,0,False Negative,4
+Average Packet Size,4,0,False Negative,4
+Fwd Packet Length Mean,4,1,False Negative,4
