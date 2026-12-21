@@ -1,0 +1,4 @@
+definition,matched_test_rows,test_rows,percent
+Raw features and original label,58734,424612,13.832
+Raw features only,58879,424612,13.867
+Model features before scaling,103744,424612,24.433
