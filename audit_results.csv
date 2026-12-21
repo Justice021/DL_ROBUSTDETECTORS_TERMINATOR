@@ -1,0 +1,10 @@
+issue,count,implication
+Exact extra rows,331200,Repeated traffic can leak between splits.
+Conflicting vectors,719,A feature vector can have contradictory labels.
+Rows in conflicts,7144,Resolve entire groups before splitting.
+NaN entries,1358,Mark missing rates before fitting.
+Infinite entries,4376,Convert non-finite rates to missing.
+Negative entries,2446321,Separate missing windows from invalid sizes.
+Constant features,8,Recheck variance on training rows.
+Copied features,14,Remove extra columns before comparing rows.
+Damaged labels,2180,Repair text and retain the originals.
