@@ -1,0 +1,11 @@
+Model,C,Validation PR-AUC,Fit Time (s),Stage,Training Samples,Learning Rate,Max Leaf Nodes,Seed,Class Weight
+Logistic Regression,0.01,0.9544654014453772,9.220915551999951,Tuning,200000,,,42,balanced
+Logistic Regression,0.1,0.9610649424978722,17.624137625999992,Tuning,200000,,,42,balanced
+Logistic Regression,1.0,0.9677938558483123,31.146843770000032,Tuning,200000,,,42,balanced
+Logistic Regression,10.0,0.9717402642868496,41.00919381299991,Tuning,200000,,,42,balanced
+HistGradientBoosting,,0.9992983673191798,19.434147768999992,Tuning,200000,0.05,15.0,42,balanced
+HistGradientBoosting,,0.9997453221243123,14.111210009000388,Tuning,200000,0.05,31.0,42,balanced
+HistGradientBoosting,,0.9997764881546485,11.301878041999771,Tuning,200000,0.1,15.0,42,balanced
+HistGradientBoosting,,0.9998769869054623,14.338245232999725,Tuning,200000,0.1,31.0,42,balanced
+Logistic Regression,10.0,0.972542411245476,252.353811768,Final,1539412,,,42,balanced
+HistGradientBoosting,,0.9992796572193545,96.80218007700023,Final,1539412,0.1,31.0,42,balanced
