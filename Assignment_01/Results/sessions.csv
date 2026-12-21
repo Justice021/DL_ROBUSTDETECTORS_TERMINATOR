@@ -1,0 +1,9 @@
+file_id,file,day,rows
+0,Monday-WorkingHours.pcap_ISCX.csv,Monday,529918
+1,Tuesday-WorkingHours.pcap_ISCX.csv,Tuesday,445909
+2,Wednesday-workingHours.pcap_ISCX.csv,Wednesday,692703
+3,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Thursday,288602
+4,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Thursday,170366
+5,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Friday,225745
+6,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Friday,286467
+7,Friday-WorkingHours-Morning.pcap_ISCX.csv,Friday,191033

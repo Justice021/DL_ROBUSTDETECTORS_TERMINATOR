@@ -1,0 +1,15 @@
+copy,kept
+Subflow Fwd Packets,Total Fwd Packets
+Subflow Bwd Packets,Total Backward Packets
+Avg Fwd Segment Size,Fwd Packet Length Mean
+Avg Bwd Segment Size,Bwd Packet Length Mean
+SYN Flag Count,Fwd PSH Flags
+Bwd URG Flags,Bwd PSH Flags
+Fwd Avg Bytes/Bulk,Bwd PSH Flags
+Fwd Avg Packets/Bulk,Bwd PSH Flags
+Fwd Avg Bulk Rate,Bwd PSH Flags
+Bwd Avg Bytes/Bulk,Bwd PSH Flags
+Bwd Avg Packets/Bulk,Bwd PSH Flags
+Bwd Avg Bulk Rate,Bwd PSH Flags
+CWE Flag Count,Fwd URG Flags
+Fwd Header Length.1,Fwd Header Length
