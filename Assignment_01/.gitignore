@@ -1,0 +1,31 @@
+# Raw captures and data archives
+data/
+raw/
+cache/
+.dlc_cache/
+*.zip
+*.pcap
+*.pcapng
+*.pcap_ISCX.csv
+MachineLearningCSV.md5
+
+# Private arrays, model weights and per-flow outputs
+processed_data/
+models/
+checkpoints/
+*.npy
+*.npz
+!split_manifest.npz
+*.joblib
+*.pt
+*.pth
+*.pkl
+original_attack_labels_test.csv
+*predictions*.csv
+
+# Local environment
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
