@@ -1,0 +1,4 @@
+case,url,score,alert
+manual,https://docs.example/manual,0.9999998808,1
+catalog,https://library.example/catalog,0.9999997616,1
+weather,https://weather.example/forecast,0.9999841452,1

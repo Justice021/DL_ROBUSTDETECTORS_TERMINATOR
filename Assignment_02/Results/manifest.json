@@ -1,0 +1,51 @@
+{
+  "purpose": "Reproduction record. Original data are excluded from this package.",
+  "seed": 42,
+  "python": "3.14.4",
+  "training": "CUDA, PyTorch 2.15.0+cu134, seed 42",
+  "prediction": "CPU",
+  "model_bytes": 1789268,
+  "source_zip_sha256": {
+    "HDFS_v1.zip": "04f919f2185821f23f045dca611a7586429bdabc601bd7b43f30005f8e289b01",
+    "phiusiil.zip": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a"
+  },
+  "split": {
+    "url_test_domains": 33013,
+    "url_cross_split_domain_overlap": 0,
+    "HDFS_sample": 150000,
+    "HDFS_test": 22500,
+    "HDFS_unseen": 858
+  },
+  "sha256": {
+    ".gitignore": "fe9b366ef726c3901adfd3d7fea4585e034669a2388aeeedfbc1b7d0a22e3509",
+    "data/README.md": "09fc3422722cf105af61e889176e7ee062f46e2f01765d90bbd6ef59e3f03dc7",
+    "examples/blocks20.csv": "2e715c72b5b3d8ec3371042d7a1809e20acd162462e51a21ff66dd1503e8e126",
+    "examples/format_demo.csv": "62d8426080df6f162713da4e2f2a83d754454e6646530e82c70908d72ab35897",
+    "models/cnn.pt": "0b9a00f4f52203264e5e24de6502872ae5d66580aac28e5b14ebf0138a313202",
+    "models/count_baseline.joblib": "7c99116844c8b36a2b188541629bc73c48591739de6bc0d3d136b82cbcc2f941",
+    "models/gru.pt": "3016b25505c5cfafb082808f66a7872ccd04aff5502ab42c57fadf0258e97d0f",
+    "models/log.json": "01723fa1e14255b30ab55dfe5b15bbaacb90de93b0ab727b5d39abfd204067e7",
+    "models/url.json": "fbd0db02f936f65c321ad0558325f16be332ddf7b302be956a4ea736f76cecad",
+    "models/url_baseline.joblib": "621d229e93a5c2e0bf36367fc15eb0082e8b24081dff2446ed42742fedb8dbfe",
+    "notebooks/part1_phishing.ipynb": "f4defbfa38a12ab701996753a34e9fee6b26cb0c2aa4908323dacf3d6b355d05",
+    "notebooks/part2_logs.ipynb": "f1e07402f49b43e0cbc4a208fd0e6e32a037422548858589727bb8124c64b741",
+    "notebooks/part3_handover.ipynb": "c19c10c5c8d46eea68ab4ee0d7ccc07218293772345b5294d2da5c21fa278905",
+    "predict.py": "c3bcefec148255d7ca9ed74f0a70d2de2105b80053e401e00982cdf45aa6188b",
+    "README.md": "4f6abd233f74b58180ea0938385ab941e8d15bb26877518feef9de412437c62e",
+    "requirements.txt": "a6b1096d8ba6b8f32c3567778a77bd6627f4e3dbbbf690446d78db5e00ac5006",
+    "results/blocks20_scored.csv": "113b8b0d6d9f9ca8093ddd437f562d336b6a981dede0c7252e25e799253a7072",
+    "results/cnn_curves.png": "f846316fe7adde08f6c64a7a56d327f0cb18417efabf54dba6677c460d2f18c9",
+    "results/forecast.json": "e133e222e954c704db89265f79a88a7656dcb2fa01b75e906c92a5c5fcd7f24c",
+    "results/format_demo_scored.csv": "96c0ebb97a036177f2b2738410e899dea1608692c9a93524f6a9f46bdc9bbee2",
+    "results/gru_curves.png": "dce6b807cfd48e8505b2d9a0bf8a01064ba9b632af72988e9118b30eb4cb921c",
+    "results/log.json": "b987d065762edf4e653c9a995822c378f506852d8eab226560470497b4d0c6a0",
+    "results/url.json": "36e20891bc54e50c4967cf0f628df0b15c6a227abf173766a8f9ca8eadd69c68",
+    "results/url_lengths.png": "24446b1775bfe0a8487b5203722a91a8ddf9c229f788e54eb5b827c08a605aca",
+    "src/__init__.py": "8dc3bcb9fbb87758ae1b1f3bfa67b1ebeb4e4c02d02896b61fa771f4cd5ee567",
+    "src/common.py": "34f69944c2859e1ef7112f9e426b5c9ea198b808eefedfe5340241de3b40e956",
+    "src/logs.py": "f3b204b07cffa4ddbd48a55fb0f99c7c92a73c1b465761c65dadda0b0c36bef3",
+    "src/urls.py": "2dde135a87a57db0c63ad2c2a66852840890c9419f88b6136ecb2bc46b632eb2",
+    "tests/__init__.py": "676ea9bedd8a101f776db695893ffe87b5bf2d1baaa3bcbdadcd6579d1318c11",
+    "tests/test_handover.py": "0f31867feb6eb2c88f5f7b2d193dd3fdbd23220b6a35d835ee554caa5b5c34a0"
+  }
+}
